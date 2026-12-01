@@ -1,0 +1,38 @@
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    text-align: center;
+    min-height: 100vh;
+}
+
+h1 {
+    margin-top: 30px;
+}
+
+.space-pic {
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.planet-pic {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.planet-facts {
+    list-style: none;
+    padding: 0;
+    line-height: 2;
+}
+
+.error-message {
+    color: #ff6b6b;
+    font-weight: bold;
+}

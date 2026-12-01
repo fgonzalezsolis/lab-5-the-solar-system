@@ -1,0 +1,9 @@
+<nav class="navbar navbar-expand navbar-light bg-light">
+  <a class="navbar-brand" href="/">Solar System</a>
+  <ul class="navbar-nav">
+    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+    <% for(let p of planets){ %>
+      <li class="nav-item"><a class="nav-link" href="/planetInfo?planet=<%= p %>"><%= p %></a></li>
+    <% } %>
+  </ul>
+</nav>
